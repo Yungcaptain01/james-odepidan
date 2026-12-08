@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>James Odepidan | Health Data Scientist</title>
+  <meta name="description" content="Portfolio of James Oluwafemi Odepidan, public health research assistant specializing in R and health data analysis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <a class="brand" href="#top">J. Odepidan</a>
+    <nav aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO / ABOUT -->
+    <section class="hero" id="top">
+      <p class="role">Health data scientist and researcher</p>
+      <h1>James Oluwafemi Odepidan</h1>
+      <p class="lede">I'm a public health research assistant specializing in R and health data analysis. I turn health data into insight that supports stronger healthcare systems, evidence-based decisions, and the prediction and prevention of illness and death from non-communicable diseases.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <div class="project-text">
+          <h3>Diabetes risk prediction from routine clinical markers</h3>
+          <p>A reproducible R pipeline that predicts elevated diabetes risk from routine clinical and metabolic markers. I compared three models using 5-fold cross-validation. All three reached about 0.89 AUC on held-out data, and glucose, BMI, and age were the strongest predictors.</p>
+          <dl class="facts">
+            <div><dt>Role</dt><dd>Developed and validated the prediction models</dd></div>
+            <div><dt>Tools</dt><dd>R, RStudio, tidyverse, dplyr, ggplot2</dd></div>
+            <div><dt>Result</dt><dd>ROC AUC of 0.89</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/Yungcaptain01/R-studio/tree/main/Diabetes%20risk%20factor%20predictive%20model" target="_blank" rel="noopener">View code on GitHub</a>
+        </div>
+
+        <div class="project-viz">
+          <div class="tabs" role="tablist" aria-label="Choose a model">
+            <button role="tab" aria-selected="true" data-model="all">All models</button>
+            <button role="tab" aria-selected="false" data-model="logistic">Logistic regression</button>
+            <button role="tab" aria-selected="false" data-model="elastic">Elastic net</button>
+            <button role="tab" aria-selected="false" data-model="forest">Random forest</button>
+          </div>
+          <p class="model-note" id="modelNote" aria-live="polite"></p>
+          <div class="chart-wrap">
+            <canvas id="aucChart" role="img" aria-label="Bar chart of held-out ROC AUC for three models, each about 0.89"></canvas>
+          </div>
+          <p class="caption">Held-out ROC AUC, 5-fold cross-validation. The dashed line marks chance (0.50).</p>
+
+          <h4>Strongest predictors</h4>
+          <ol class="predictors">
+            <li>Glucose</li>
+            <li>BMI</li>
+            <li>Age</li>
+          </ol>
+
+          <figure>
+            <!-- Loaded from your repo. If the repo is renamed or made private, the image will hide itself. -->
+            <img id="ageImg" loading="lazy"
+                 src="https://raw.githubusercontent.com/Yungcaptain01/R-studio/main/Diabetes%20risk%20factor%20predictive%20model/outputs/04_age_distribution.png"
+                 alt="Age distribution of the study population, produced in R with ggplot2">
+            <figcaption>Age distribution plot from the analysis, made with ggplot2.</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Data cleaning</li>
+        <li>Data wrangling</li>
+        <li>Data visualization</li>
+        <li>R programming</li>
+        <li>tidyverse and dplyr</li>
+        <li>ggplot2</li>
+        <li>Predictive modelling</li>
+        <li>Public health research</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to research assistant roles, collaborations, and opportunities in health data science.</p>
+      <ul class="links">
+        <li><a href="mailto:odepidanfemi11@gmail.com">odepidanfemi11@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/james-odepidan-a5617a38b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Yungcaptain01" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><p>&copy; <span id="year"></span> James Oluwafemi Odepidan</p></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
